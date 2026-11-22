@@ -59,7 +59,3 @@ The project is divided into small modules, with each module having a specific re
        Check executable        Check installed version
 
 
-## 5. Out of scope / not implemented
-
-Update command, log file, persistent config writes, `version_regex`, non-apt package managers. Items in the audit that concern these were found not applicable to this codebase and no such features were added; see TESTING.md.
-
