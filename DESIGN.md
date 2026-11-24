@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-The eSim Tool Manager is a command-line Python application created for the FOSSEE eSim Semester Long Internship 2026, Task 5.
+The eSim Tool Manager is a command-line Python application created for the FOSSEE eSim Winter Internship 2026, Task 5.
 
 The purpose of the project is to make it easier to manage external tools used with eSim. The current implementation supports Ngspice and KiCad and can detect whether they are installed, check their versions, check installation prerequisites, install missing tools, and verify the installation afterwards.
 
