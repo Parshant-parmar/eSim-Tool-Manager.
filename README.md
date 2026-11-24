@@ -1,6 +1,6 @@
 # eSim Tool Manager
 
-A small command-line tool manager built for the FOSSEE eSim Semester Long Internship 2026, Task 5.
+A small command-line tool manager built for the FOSSEE eSim Winter Internship 2026, Task 5.
 
 The purpose of this project is to make it easier to manage external tools used with eSim. Instead of manually checking whether a tool is installed, checking its version, and installing it when it is missing, the tool manager handles these steps through a single CLI.
 
